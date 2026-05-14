@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda / virtualenv
+.conda/
+envs/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code internal
+.claude/
+
+# Raw dataset (54MB, use DVC or separate storage)
+dataset/
+
+# Generated artifacts
+data/train.npz
+data/eval_segments.npz
+model/best_model.pt
+model/training_history.npz
+eval/evaluation_plots.png
+export/imu_dr_model.onnx
+export/imu_dr_model.onnx.data
+
+# OS
+.DS_Store
+Thumbs.db
